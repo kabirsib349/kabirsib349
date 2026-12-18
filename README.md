@@ -1,53 +1,75 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=007ACC&height=200&section=header&text=Ibrahim%20KABIR%20SALEH&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+
+# Ibrahim Kabir Saleh
+
+### Étudiant ingénieur — Développeur Full-Stack
+**Java / Spring Boot · React / TypeScript · PostgreSQL**
+
+Angers, France · Mobile France entière
+
+[![Email](https://img.shields.io/badge/Email-khaliloukabir%40gmail.com-0f766e?style=flat-square&logo=gmail&logoColor=white)](mailto:khaliloukabir@gmail.com)
+
 </div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=007ACC&center=true&vCenter=true&width=600&lines=Developpeur+Full-Stack;Je+build+des+trucs+sympas;Createur+d'applications" alt="Typing SVG" />
-</p>
+---
 
-<p align="center">
-  <i>J'aime quand le code est clean, que l'interface est fluide, et que ca tourne tres vite.</i>
-</p>
+## À propos
 
-<br>
+Étudiant en dernière année à l'**ESEO** (option développement logiciel, diplôme d'ingénieur prévu en 2028), je conçois des applications full-stack de bout en bout : conception d'API REST, modélisation de bases de données PostgreSQL, interfaces React/TypeScript et sécurité applicative (authentification JWT, conformité RGPD).
+
+**Je recherche un stage de fin d'études de 6 mois à partir de juillet 2027**, partout en France.
+
+---
+
+## Stack technique
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,spring,nextjs,react,vue,ts,tailwind,flutter,dart,postgres,sqlite,git,github&theme=dark&perline=7" />
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
 </div>
 
-<br>
+**Backend :** Java, Spring Boot, Node.js, Python · conception d'API REST, tests unitaires
+**Frontend :** React, Next.js, Vue.js, TypeScript, Tailwind CSS
+**Bases de données :** PostgreSQL, MySQL, Prisma, Hibernate, MongoDB, Firebase
+**Outils & méthodes :** Git/GitHub, IntelliJ, VS Code, Postman, SonarQube · Agile / Scrum
 
 ---
 
-<h2 align="center">Mes Projets</h2>
+## Projets
 
-<br>
+### [MedDataCollect — Plateforme de collecte de données de santé](https://github.com/kabirsib349/pfe-plateforme-sante-chu)
+Plateforme web conforme au RGPD permettant à des chercheurs et médecins hospitaliers de créer des formulaires d'étude, collecter des données médicales et les exporter de façon standardisée. Authentification JWT et MFA/OTP, gestion stricte des rôles, anonymisation et consentement, export CSV sécurisé, qualité suivie avec SonarCloud.
+`Java` `Spring Boot` `PostgreSQL` `Next.js` `Tailwind CSS` `RGPD`
 
-**[KMusic](https://github.com/kabirsib349/kmusic)** 
-> Application de streaming musical auto-hebergee (SaaS). Lecteur temps reel tres fluide et telechargement YouTube HD integre.
-> *Python, Flask, SocketIO, Vanilla JS*
+### [K-note — Application de gestion de notes SaaS](https://github.com/kabirsib349/appli-note)
+Application de prise de notes conçue comme un produit SaaS complet : éditeur de texte riche, assistance IA à la rédaction via l'API Gemini, authentification OAuth, abonnements Premium avec Stripe et portail client, export PDF, mode sombre/clair.
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` `NextAuth` `Stripe` `API Gemini`
 
-<br>
+### [Angers Connect — Application citoyenne Open Data](https://github.com/kabirsib349/angers-connect-main)
+Application mobile Flutter affichant en temps réel les travaux de voirie de la ville d'Angers à partir de l'Open Data d'Angers Loire Métropole : carte interactive OpenStreetMap, géolocalisation, recherche instantanée, favoris persistés en local et mode hors-ligne.
+`Flutter` `Dart` `API REST` `Hive` `OpenStreetMap`
 
-**[Angers Connect](https://github.com/kabirsib349/angers-connect-main)**
-> Application connectee a l'Open Data de la ville d'Angers. Mode hors-ligne et carte interactive integres.
-> *Flutter, Dart, API REST, NoSQL Hive*
+### [KMusic — Streaming musical](https://github.com/kabirsib349/kmusic)
+Application de streaming musical avec lecteur temps réel fluide et téléchargement intégré.
+`Python` `Flask` `SocketIO` `JavaScript`
 
-<br>
-
-**[Appli-Note (SaaS)](https://github.com/kabirsib349/appli-note)**
-> Plateforme premium de gestion de notes avec systeme d'abonnement complet et authentification OAuth.
-> *Next.js, TypeScript, Prisma, Stripe*
-
-<br>
-
-**[Medical Data CHU](https://github.com/kabirsib349/pfe-plateforme-sante-chu)**
-> Plateforme hautement securisee de collecte de donnees medicales pour un centre hospitalier universitaire (PFE).
-> *Java, Springboot, Next.js, RGPD*
+### Autres projets
+- **[SRT Translator](https://github.com/kabirsib349/srt-translator)** — Traduction automatique de sous-titres .srt anglais → français. `Python` `FastAPI` `WebSocket`
+- **[TaskManager](https://github.com/kabirsib349/taskmanager)** — Gestionnaire de tâches, backend Java. `Java` `Maven`
 
 ---
 
-<p align="center">
-  <i>(Consultez mes repertoires pour voir plus de code source)</i>
-</p>
+<div align="center">
+
+*J'aime quand le code est propre, l'interface fluide, et que ça tourne vite.*
+
+</div>
