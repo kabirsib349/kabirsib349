@@ -59,12 +59,12 @@ Application mobile Flutter affichant en temps réel les travaux de voirie de la 
 `Flutter` `Dart` `API REST` `Hive` `OpenStreetMap`
 
 ### [KMusic — Streaming musical](https://github.com/kabirsib349/kmusic)
-Application de streaming musical avec lecteur temps réel fluide et téléchargement intégré.
+Application de streaming musical personnel : lecteur temps réel (WebSocket), gestes tactiles, pochettes automatiques, import de fichiers audio et téléchargement intégré, interface sombre type Apple Music.
 `Python` `Flask` `SocketIO` `JavaScript`
 
 ### Autres projets
 - **[SRT Translator](https://github.com/kabirsib349/srt-translator)** — Traduction automatique de sous-titres .srt anglais → français. `Python` `FastAPI` `WebSocket`
-- **[TaskManager](https://github.com/kabirsib349/taskmanager)** — Gestionnaire de tâches, backend Java. `Java` `Maven`
+- **[TaskManager](https://github.com/kabirsib349/taskmanager)** — Backend d'un gestionnaire de tâches en tableaux et colonnes (en cours de construction). `Java` `Spring Boot` `PostgreSQL`
 
 ---
 
